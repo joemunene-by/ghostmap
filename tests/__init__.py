@@ -1,0 +1,1 @@
+"""ghostmap test suite."""
