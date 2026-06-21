@@ -1,4 +1,8 @@
-# ghostmap
+<p align="center">
+  <img src="assets/logo.svg" width="120" height="120" alt="ghostmap logo">
+</p>
+
+<h1 align="center">ghostmap</h1>
 
 ghostmap is an authorized web application vulnerability scanner. It crawls a
 target web app (auth-aware), probes discovered injection points for reflected
